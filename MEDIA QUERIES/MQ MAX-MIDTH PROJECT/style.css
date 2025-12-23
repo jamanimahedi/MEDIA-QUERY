@@ -1,0 +1,362 @@
+/* ========= GLOBAL STYLES ========= */
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+body {
+  font-family: system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI",
+    sans-serif;
+  background: linear-gradient(180deg, #1c120f 0%, #120b09 40%, #0b0807 100%);
+  color: #fdf5ea;
+  line-height: 1.6;
+}
+
+/* Text styling examples */
+h1,
+h2,
+h3 {
+  text-transform: capitalize;
+}
+
+.section-title {
+  font-size: 2rem;
+  text-align: center;
+  margin-bottom: 0.5rem;
+}
+
+.section-subtitle,
+.about-text,
+.contact-text {
+  text-align: center;
+  max-width: 640px;
+  margin: 0 auto 1.8rem;
+  font-size: 0.98rem;
+  color: #f3e3cc;
+}
+
+/* Utility classes */
+.btn {
+  border: none;
+  padding: 0.6rem 1.3rem;
+  border-radius: 999px;
+  cursor: pointer;
+  font-size: 0.95rem;
+  font-weight: 600;
+  display: inline-flex; /* display: inline-flex (flex + inline) */
+  align-items: center;
+  gap: 0.45rem;
+}
+
+.btn-primary {
+  background: linear-gradient(90deg, #d17b39, #f0a85c);
+  color: #1b0f0b;
+}
+
+.btn-secondary {
+  background: #201312;
+  color: #ffe1b3;
+  border: 1px solid #f0a85c;
+}
+
+.btn-outline {
+  background: transparent;
+  color: #f8e2c0;
+  border: 1px solid #f8e2c0;
+}
+
+/* ========= HEADER ========= */
+.site-header {
+  display: flex; /* flex property */
+  align-items: center;
+  justify-content: space-between;
+  padding: 0.9rem 1.5rem;
+  border-bottom: 1px solid rgba(255, 255, 255, 0.08);
+  backdrop-filter: blur(10px);
+  position: sticky;
+  top: 0;
+  z-index: 10;
+  background: linear-gradient(
+    90deg,
+    rgba(10, 6, 4, 0.9),
+    rgba(24, 16, 11, 0.9)
+  );
+}
+
+.logo {
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+  font-weight: 700;
+  font-size: 1.1rem;
+}
+
+.logo i {
+  font-size: 1.3rem;
+  color: #f2b56e;
+}
+
+/* nav links use inline-block to show display property */
+.nav-links li {
+  display: inline-block; /* display: inline-block */
+  margin-left: 1rem;
+}
+
+.nav-links a {
+  color: #fdf5ea;
+  text-decoration: none;
+  font-size: 0.95rem;
+}
+
+.nav-links a:hover {
+  color: #f2b56e;
+}
+
+/* ========= HERO ========= */
+.hero {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  padding: 2.5rem 1.5rem 2rem;
+}
+
+.hero-text {
+  flex: 1 1 260px;
+  max-width: 520px;
+}
+
+.tagline {
+  font-size: 0.9rem;
+  letter-spacing: 1px;
+  text-transform: uppercase;
+  color: #f3e3cc;
+  margin-bottom: 0.75rem;
+}
+
+.hero h1 {
+  font-size: 2.3rem;
+  margin-bottom: 0.75rem;
+}
+
+.hero-description {
+  font-size: 0.98rem;
+  margin-bottom: 1.4rem;
+  color: #f5ddc6;
+}
+
+/* hero photo (simple gradient circle) */
+.hero-image {
+  flex: 1 1 220px;
+  display: flex;
+  justify-content: center;
+  padding: 1rem 0;
+}
+
+.coffee-circle {
+  width: 220px;
+  height: 220px;
+  border-radius: 50%;
+  background: radial-gradient(circle at 30% 30%, #ffecc4, #8a4a24, #1b0f0b);
+  border: 6px solid rgba(255, 255, 255, 0.2);
+  box-shadow: 0 24px 40px rgba(0, 0, 0, 0.7);
+}
+
+/* ========= PRODUCTS ========= */
+.products-section {
+  padding: 1.5rem 1.5rem 2.5rem;
+}
+
+.products-grid {
+  display: flex; /* Flex container for product cards */
+  flex-wrap: wrap;
+  gap: 1.4rem;
+  justify-content: center;
+  margin-top: 1.5rem;
+}
+
+/* product cards demonstrate box model */
+.product-card {
+  background: linear-gradient(145deg, #1d120f, #2a1814);
+  border-radius: 18px;
+  border: 1px solid rgba(255, 255, 255, 0.06);
+  width: 100%;
+  max-width: 320px;
+  padding: 0.9rem;
+  position: relative;
+  overflow: hidden;
+}
+
+/* Float badge (float:left) */
+.product-card .badge {
+  float: left;        /* float usage */
+  background: #f2b56e;
+  color: #24130f;
+  padding: 0.25rem 0.65rem;
+  border-radius: 999px;
+  font-size: 0.72rem;
+  font-weight: 700;
+  margin-bottom: 0.5rem;
+}
+
+/* IMAGE styling */
+.product-image {
+  clear: both;
+  height: 160px;
+  width: 100%;
+  border-radius: 14px;
+  margin-bottom: 0.75rem;
+  object-fit: cover;  /* image ko crop karke fit karega */
+  display: block;
+}
+
+.product-content {
+  padding: 0.2rem 0.1rem 0.5rem;
+}
+
+.product-title {
+  font-size: 1.1rem;
+  margin-bottom: 0.2rem;
+}
+
+.product-desc {
+  font-size: 0.9rem;
+  color: #f3e1c5;
+  margin-bottom: 0.6rem;
+}
+
+.price-row {
+  display: flex;
+  align-items: baseline;
+  gap: 0.5rem;
+  margin-bottom: 0.4rem;
+}
+
+.price {
+  font-size: 1.1rem;
+  font-weight: 700;
+}
+
+.old-price {
+  font-size: 0.9rem;
+  text-decoration: line-through;
+  color: #bb9b79;
+}
+
+.rating {
+  font-size: 0.8rem;
+  color: #f7c15a;
+  margin-bottom: 0.7rem;
+}
+
+.rating-text {
+  color: #fef6e0;
+}
+
+/* display:none example */
+.hidden-text {
+  display: none;    /* Display type: none */
+}
+
+/* ========= ABOUT ========= */
+.about-section {
+  padding: 2rem 1.5rem 2.5rem;
+  background: radial-gradient(circle at top, #20110e, #0a0605);
+}
+
+.about-info {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 1.2rem;
+  justify-content: center;
+  margin-top: 1.2rem;
+}
+
+.about-card {
+  width: 100%;
+  max-width: 260px;
+  border-radius: 16px;
+  border: 1px solid rgba(255, 255, 255, 0.08);
+  padding: 1rem;
+  text-align: center;
+  background: linear-gradient(145deg, #201411, #2d1915);
+}
+
+.about-icon {
+  font-size: 1.8rem;
+  margin-bottom: 0.5rem;
+  color: #f2b56e;
+}
+
+/* ========= CONTACT ========= */
+.contact-section {
+  padding: 2rem 1.5rem 1.5rem;
+}
+
+/* ========= FOOTER ========= */
+.site-footer {
+  padding: 1rem 1.5rem;
+  border-top: 1px solid rgba(255, 255, 255, 0.1);
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: 0.75rem;
+  font-size: 0.85rem;
+  background: #080403;
+}
+
+.footer-icons i {
+  margin-left: 0.7rem;
+}
+
+/* ========= DISPLAY: BLOCK / INLINE EXAMPLES ========= */
+
+/* Paragraphs are block elements by default (display: block) */
+p {
+  display: block;
+}
+
+/* Inline elements example */
+.section-subtitle span {
+  display: inline;
+}
+
+/* ========= RESPONSIVE DESIGN (MIN-WIDTH MQ) ========= */
+
+/* Tablets and up */
+@media (min-width: 600px) {
+  .hero {
+    padding-inline: 3rem;
+  }
+
+  .products-section,
+  .about-section,
+  .contact-section,
+  .site-footer {
+    padding-inline: 3rem;
+  }
+}
+
+/* Desktops and large screens */
+@media (min-width: 900px) {
+  .hero {
+    padding: 3rem 5rem 2.5rem;
+  }
+
+  .products-section,
+  .about-section,
+  .contact-section,
+  .site-footer {
+    padding-inline: 5rem;
+  }
+
+  .hero h1 {
+    font-size: 2.8rem;
+  }
+
+  /* More space between product cards on wide screens */
+  .products-grid {
+    justify-content: space-between;
+  }
+}

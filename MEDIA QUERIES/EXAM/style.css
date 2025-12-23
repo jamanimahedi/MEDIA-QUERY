@@ -1,0 +1,111 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: Arial, sans-serif;
+}
+
+/* NAVBAR */
+.navbar {
+  display: flex;
+  justify-content: space-between;
+  padding: 15px 40px;
+  background: black;
+  color: white;
+}
+
+.menu a {
+  margin-left: 20px;
+  color: #ccc;
+  text-decoration: none;
+}
+
+.menu .active {
+  color: #4c5cff;
+}
+
+/* HERO */
+.hero {
+  display: flex;
+  align-items: center;
+  padding: 60px;
+  background: #1f2335;
+  color: white;
+}
+
+.hero-img {
+  width: 50%;
+  height: 250px;
+  background: gray;
+}
+
+.hero-text {
+  width: 50%;
+  padding-left: 40px;
+}
+
+/* PRODUCTS */
+.products {
+  display: flex;
+  justify-content: center;
+  padding: 60px;
+  gap: 30px;
+}
+
+.card {
+  width: 200px;
+  height: 200px;
+  background: #eee;
+  text-align: center;
+  line-height: 200px;
+}
+
+/* ========================= */
+/* ===== MEDIA QUERIES ===== */
+/* ========================= */
+
+/* TABLET */
+@media (max-width: 992px) {
+  .hero {
+    flex-direction: column;
+    text-align: center;
+  }
+
+  .hero-img,
+  .hero-text {
+    width: 100%;
+    padding: 0;
+  }
+
+  .products {
+    flex-wrap: wrap;
+  }
+
+  .card {
+    width: 45%;
+  }
+}
+
+/* MOBILE */
+@media (max-width: 576px) {
+  .navbar {
+    flex-direction: column;
+    text-align: center;
+  }
+
+  .menu a {
+    display: block;
+    margin: 10px 0;
+  }
+
+  .products {
+    flex-direction: column;
+  }
+
+  .card {
+    width: 100%;
+  }
+}

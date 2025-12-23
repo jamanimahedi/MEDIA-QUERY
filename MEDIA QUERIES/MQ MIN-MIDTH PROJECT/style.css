@@ -1,0 +1,143 @@
+:root{
+  --page-max: 1100px;
+  --gutter: 1rem;
+  --bg: #f6f8fb;
+  --card: #ffffff;
+  --muted: #6b7280;
+  --accent: #2563eb;
+}
+
+*,*::before,*::after{box-sizing:border-box}
+body{
+  margin:0;
+  background:var(--bg);
+  font-family:Inter, sans-serif;
+  color:#0f172a;
+  padding:2rem;
+}
+
+/* Container */
+.container{
+  width:100%;
+  max-width:var(--page-max);
+  margin:0 auto;
+  padding-inline:clamp(0.75rem, 2.5vw, 2rem);
+}
+
+/* Header */
+.site-header{
+  background:linear-gradient(90deg, rgba(37,99,235,0.08), rgba(37,99,235,0.02));
+  border-radius:12px;
+  padding:1.2rem;
+  margin-bottom:1.5rem;
+  display:flex;
+  align-items:center;
+  justify-content:space-between;
+  flex-wrap:wrap;
+}
+
+.brand{
+  display:flex;
+  gap:0.75rem;
+  align-items:center;
+}
+
+.logo{
+  width:48px;
+  height:48px;
+  border-radius:10px;
+  background:linear-gradient(135deg,#60a5fa,#2563eb);
+  display:flex;
+  align-items:center;
+  justify-content:center;
+  color:white;
+  font-weight:700;
+}
+
+.title{font-weight:600}
+.subtitle{color:var(--muted);font-size:0.85rem}
+
+.btn{
+  background:var(--accent);
+  color:white;
+  padding:0.5rem 0.9rem;
+  border-radius:8px;
+  text-decoration:none;
+  font-weight:600;
+}
+
+/* Hero */
+.hero{
+  display:grid;
+  grid-template-columns:1fr;
+  gap:1rem;
+}
+
+.hero-heading{
+  margin:0;
+  font-size:clamp(1.35rem, 4vw, 1.9rem);
+}
+
+.hero-text{margin:0 0 0.75rem 0}
+
+.hero-visual{
+  max-width:900px;
+  margin:auto;
+  border-radius:10px;
+  overflow:hidden;
+  box-shadow:0 6px 18px rgba(12,20,40,0.06);
+}
+
+.hero img{
+  width:100%;
+  height:auto;
+}
+
+/* Cards */
+.card{
+  background:var(--card);
+  padding:1rem;
+  border-radius:10px;
+  margin:auto;
+  max-width:720px;
+  box-shadow:0 6px 18px rgba(12,20,40,0.04);
+}
+
+.card h3{
+  margin:0 0 0.5rem;
+}
+
+/* Grid */
+.demo-grid{
+  display:grid;
+  gap:1rem;
+  grid-template-columns:repeat(auto-fit,minmax(min(220px,45%),1fr));
+}
+
+.demo-box{
+  background:white;
+  padding:0.9rem;
+  border-radius:8px;
+  box-shadow:0 3px 10px rgba(0,0,0,0.05);
+}
+
+.muted{color:var(--muted)}
+
+/* Footer */
+footer{
+  margin-top:1.5rem;
+  text-align:center;
+  color:var(--muted);
+}
+
+/* Responsive */
+@media (min-width:900px){
+  .hero{
+    grid-template-columns:1fr 380px;
+    gap:1.5rem;
+  }
+  
+  .hero-visual{
+    max-width:380px;
+  }
+}

@@ -1,0 +1,102 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>FluidFrame — max-width demo</title>
+
+  <!-- External CSS -->
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="container">
+
+    <header class="site-header">
+      <div class="brand">
+        <div class="logo">FF</div>
+        <div>
+          <div class="title">FluidFrame</div>
+          <div class="subtitle">Demo: Practical uses of <code>max-width</code> in CSS</div>
+        </div>
+      </div>
+      <nav>
+        <a class="btn" href="#examples">See Examples</a>
+      </nav>
+    </header>
+
+    <main>
+      <section class="hero">
+        <div>
+          <h1 class="hero-heading">
+            Max-width: control your layout, keep it readable
+          </h1>
+          <p class="muted hero-text">
+            Yeh site chhote mobile screen se lekar large monitors tak perfect behave karta hai — max-width ki wajah se.
+          </p>
+
+          <div class="card">
+            <h3>Why use <code>max-width</code>?</h3>
+            <p class="muted">
+              Text lines too wide ho jaye to reading mushkil hoti hai. 
+              <code>max-width</code> se design clean aur readable rehta hai.
+            </p>
+          </div>
+        </div>
+
+        <aside>
+          <figure class="hero-visual">
+            <img src="https://picsum.photos/id/1015/1200/800" alt="Demo Image" />
+          </figure>
+        </aside>
+      </section>
+
+      <section id="examples" class="examples">
+
+        <div class="card">
+          <h3>Image constrained with max-width</h3>
+          <p class="muted">
+            Wrapper par <code>max-width</code> lagaya hai, image auto adjust hoti hai.
+          </p>
+        </div>
+
+        <div class="card">
+          <h3>Cards: readable line length</h3>
+          <p class="muted">
+            Cards max-width 720px use karke readability improve karte hain.
+          </p>
+        </div>
+
+        <div class="card">
+          <h3>Responsive grid + column max-width</h3>
+          <p class="muted">Resize karke dekho, grid automatically adjust hota hai.</p>
+
+          <div class="demo-grid">
+            <div class="demo-box">
+              <strong>Card A</strong>
+              <small>Max approx 220px</small>
+              <p class="muted">Column width controlled.</p>
+            </div>
+
+            <div class="demo-box">
+              <strong>Card B</strong>
+              <small>Responsive</small>
+              <p class="muted">Viewport ke hisaab se adjust hota hai.</p>
+            </div>
+
+            <div class="demo-box">
+              <strong>Card C</strong>
+              <small>Try resizing</small>
+              <p class="muted">Observe the grid layout.</p>
+            </div>
+          </div>
+        </div>
+
+      </section>
+    </main>
+
+    <footer>
+      Built with ❤️ — FluidFrame max-width demo.
+    </footer>
+  </div>
+</body>
+</html>
